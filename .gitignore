@@ -1,0 +1,16 @@
+# Java
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Binaires C
+compare/random_c
+compare/*.exe
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
